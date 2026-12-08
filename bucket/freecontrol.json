@@ -29,10 +29,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "url": "https://github.com/pdone/FreeControl/releases/download/v$version/FreeControl_${version}_windows_x64.exe"
+                "url": "https://github.com/pdone/FreeControl/releases/download/v$version/FreeControl_${version}_windows_x64.exe"
             },
             "arm64": {
-                "url": "url": "https://github.com/pdone/FreeControl/releases/download/v$version/FreeControl_${version}_windows_arm64.exe"
+                "url": "https://github.com/pdone/FreeControl/releases/download/v$version/FreeControl_${version}_windows_arm64.exe"
             }
         }
     }
